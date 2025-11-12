@@ -2,7 +2,7 @@
 
 This homework assignment covers content from the third theme of the course: *Non-normal Data*. For this assignment, you will create a Quarto document to partially replicate Figure 1 of [Switzer and Teodoro (2017)](https://mannyteodoro.com/wp-content/uploads/2014/03/SwitzerTeodoro-JAWWA-2017-Color-of-Drinking-Water.pdf).
 
-![](images/fig1.png){width="450"}
+![](images/fig1.png)
 
 The data underlying this figure can be found in this repository's `data/` folder. In your Quarto document, perform the following tasks.
 
